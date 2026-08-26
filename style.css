@@ -1,0 +1,67 @@
+h1 {
+    color: burlywood;
+    margin-top: 10px;
+}
+
+h2 {
+    margin-top: 30px;
+    padding-top: 15px;
+    color: brown;
+}
+
+body {
+    background-color: rgb(137, 184, 224);
+}
+
+.hero-image {
+    margin-left: 325px;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+
+.hero-section {
+
+    background-color: rgb(85, 189, 189);
+    width: 100%;
+    height: 50%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-content {
+
+    background-color: beige;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.hero-container {
+
+    background-color: coral;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.testemonial-grid {
+
+    background-color: white;
+    padding-bottom: 5px;
+}
+
+.star-rating {
+
+    background-color: wheat;
+}
+
+.star {
+
+    background-color: gold;
+}
+
+.testimonial-text {
+
+    font-style: italic;
+}
